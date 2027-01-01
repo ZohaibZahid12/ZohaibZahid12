@@ -58,12 +58,13 @@
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=ZohaibZahid12&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github" alt="stats"/>
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ZohaibZahid12&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="top languages"/>
+<img height="180" src="https://github-readme-stats.hackclub.dev/api?username=ZohaibZahid12&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github" alt="stats"/>
+<img height="180" src="https://github-readme-stats.hackclub.dev/api/top-langs/?username=ZohaibZahid12&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="top languages"/>
 
 <img src="https://streak-stats.demolab.com?user=ZohaibZahid12&theme=tokyonight&hide_border=true" alt="streak" height="170"/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=ZohaibZahid12&theme=tokyonight&no-frame=true&row=1&column=7&margin-w=10" alt="trophies"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ZohaibZahid12&theme=tokyonight" alt="profile details" height="190"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ZohaibZahid12&theme=tokyonight" alt="repos per language" height="190"/>
 
 </div>
 
@@ -92,9 +93,11 @@
 
 <div align="center">
 
-<!-- Replace "your-repo-name" with your real repositories -->
-<a href="https://github.com/ZohaibZahid12/your-repo-name"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ZohaibZahid12&repo=your-repo-name&theme=tokyonight&hide_border=true" alt="project 1"/></a>
-<a href="https://github.com/ZohaibZahid12/your-repo-name-2"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ZohaibZahid12&repo=your-repo-name-2&theme=tokyonight&hide_border=true" alt="project 2"/></a>
+<!-- Add pinned repo cards here once you have repos, e.g.
+<a href="https://github.com/ZohaibZahid12/REPO"><img src="https://github-readme-stats.hackclub.dev/api/pin/?username=ZohaibZahid12&repo=REPO&theme=tokyonight&hide_border=true"/></a>
+-->
+
+_Pin your best repos on your profile — they show up right here._
 
 </div>
 
