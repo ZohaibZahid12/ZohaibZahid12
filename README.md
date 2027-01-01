@@ -23,7 +23,7 @@
 - 🔭 Currently working on **exciting new projects** — check my pinned repos
 - 🌱 Continuously learning new technologies & best practices
 - 🤝 Open to collaborating on open-source projects
-- 💬 Ask me about **software development, web, and problem solving**
+- 💬 Ask me about **AI, RAG chatbots, Django and web development**
 - ⚡ Fun fact: I turn coffee into code ☕
 
 <img src="assets/divider.svg" width="100%" alt=""/>
@@ -34,15 +34,15 @@
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=js,ts,python,java,cpp,c,html,css,php&perline=9" alt="languages"/>
+<img src="https://skillicons.dev/icons?i=python,js,ts,html,css,cpp&perline=6" alt="languages"/>
 
 **Frameworks & Libraries**
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,tailwind,django,flask,bootstrap&perline=8" alt="frameworks"/>
+<img src="https://skillicons.dev/icons?i=django,react,nextjs,nodejs,tailwind,fastapi&perline=6" alt="frameworks"/>
 
 **Databases & Cloud**
 
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,firebase,redis,aws,docker&perline=7" alt="data"/>
+<img src="https://skillicons.dev/icons?i=postgres,mysql,redis,docker,aws&perline=5" alt="data"/>
 
 **Tools**
 
@@ -58,8 +58,8 @@
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.hackclub.dev/api?username=ZohaibZahid12&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github" alt="stats"/>
-<img height="180" src="https://github-readme-stats.hackclub.dev/api/top-langs/?username=ZohaibZahid12&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="top languages"/>
+<img height="190" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ZohaibZahid12&theme=tokyonight" alt="stats"/>
+<img height="190" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ZohaibZahid12&theme=tokyonight" alt="top languages"/>
 
 <img src="https://streak-stats.demolab.com?user=ZohaibZahid12&theme=tokyonight&hide_border=true" alt="streak" height="170"/>
 
@@ -93,11 +93,11 @@
 
 <div align="center">
 
-<!-- Add pinned repo cards here once you have repos, e.g.
-<a href="https://github.com/ZohaibZahid12/REPO"><img src="https://github-readme-stats.hackclub.dev/api/pin/?username=ZohaibZahid12&repo=REPO&theme=tokyonight&hide_border=true"/></a>
--->
-
-_Pin your best repos on your profile — they show up right here._
+| Project | Description |
+|---|---|
+| [🤖 Rag-chatbot](https://github.com/ZohaibZahid12/Rag-chatbot) | Retrieval-augmented generation chatbot |
+| [🏢 multi-tenant-rag-chatbot](https://github.com/ZohaibZahid12/multi-tenant-rag-chatbot) | Multi-tenant RAG chatbot platform |
+| [💼 agency-app](https://github.com/ZohaibZahid12/agency-app) | Agency application |
 
 </div>
 
@@ -106,9 +106,7 @@ _Pin your best repos on your profile — they show up right here._
 <div align="center">
 
 <a href="https://github.com/ZohaibZahid12"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-<a href="https://linkedin.com/in/your-handle"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="https://twitter.com/your-handle"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
-<a href="mailto:your-email@example.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://www.linkedin.com/in/zohaib-zahid-malik/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 
 <br/><br/>
 
