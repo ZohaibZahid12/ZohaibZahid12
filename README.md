@@ -2,7 +2,7 @@
 
 <img src="https://raw.githubusercontent.com/ZohaibZahid12/ZohaibZahid12/main/assets/header.svg" alt="Zohaib Zahid" width="100%"/>
 
-<a href="https://github.com/ZohaibZahid12"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&width=700&lines=Hi+%F0%9F%91%8B+I'm+Zohaib+Zahid;Building+things+with+code+%F0%9F%9A%80;Always+learning%2C+always+shipping+%E2%9A%A1;Open+to+collaborations+%F0%9F%A4%9D" alt="Typing SVG"/></a>
+<a href="https://github.com/ZohaibZahid12"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&width=700&lines=Hi+%F0%9F%91%8B+I'm+Muhammad+Zohaib+Zahid;Full-Stack+Software+Engineer+%F0%9F%9A%80;4%2B+years+building+scalable+web+%26+AI+systems+%F0%9F%A4%96;Agentic+AI+%C2%B7+NestJS+%C2%B7+React+%C2%B7+Python+%E2%9A%A1" alt="Typing SVG"/></a>
 
 <p>
 <img src="https://komarev.com/ghpvc/?username=ZohaibZahid12&label=Profile+views&color=0e75b6&style=for-the-badge" alt="views"/>
@@ -20,11 +20,13 @@
 <img src="https://raw.githubusercontent.com/ZohaibZahid12/ZohaibZahid12/main/assets/terminal.svg" alt="terminal intro" width="80%"/>
 </div>
 
-- 🔭 Currently working on **exciting new projects** — check my pinned repos
-- 🌱 Continuously learning new technologies & best practices
-- 🤝 Open to collaborating on open-source projects
-- 💬 Ask me about **AI, RAG chatbots, Django and web development**
-- ⚡ Fun fact: I turn coffee into code ☕
+**Full-Stack Software Engineer** with **4+ years** of experience building and deploying scalable web applications and AI/ML systems. I design scalable backends, integrate intelligent features, and ship reliable software used in real-world production environments.
+
+- 🏦 Software Engineer at **Directed Trust Company** (Phoenix, AZ · Remote) — building a secure self-directed IRA platform
+- 🤖 Focused on **Agentic AI**, LLM workflows and RAG systems
+- ⚡ Passionate about performance optimization, clean and maintainable code, and bug-resistant systems
+- 🎓 B.S. Software Engineering · 📍 Lahore, Pakistan
+- 🤝 Open to collaboration — reach me on [LinkedIn](https://www.linkedin.com/in/zohaib-zahid-malik/)
 
 <img src="https://raw.githubusercontent.com/ZohaibZahid12/ZohaibZahid12/main/assets/divider.svg" width="100%" alt=""/>
 
@@ -34,23 +36,47 @@
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=python,js,ts,html,css,cpp&perline=6" alt="languages"/>
+<img src="https://skillicons.dev/icons?i=js,ts,python,cs,html,css&perline=6" alt="languages"/>
 
 **Frameworks & Libraries**
 
-<img src="https://skillicons.dev/icons?i=django,react,nextjs,nodejs,tailwind,fastapi&perline=6" alt="frameworks"/>
+<img src="https://skillicons.dev/icons?i=react,nextjs,nestjs,nodejs,express,django,dotnet,tailwind&perline=8" alt="frameworks"/>
 
-**Databases & Cloud**
+**Databases, Cloud & Tools**
 
-<img src="https://skillicons.dev/icons?i=postgres,mysql,redis,docker,aws&perline=5" alt="data"/>
-
-**Tools**
-
-<img src="https://skillicons.dev/icons?i=git,github,linux,vscode,figma,postman,vercel,npm&perline=8" alt="tools"/>
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,firebase,aws,gcp,docker,git,github,postman&perline=10" alt="tools"/>
 
 </div>
 
-> 💡 Edit the icon lists above — full icon names at [skillicons.dev](https://skillicons.dev).
+<img src="https://raw.githubusercontent.com/ZohaibZahid12/ZohaibZahid12/main/assets/divider.svg" width="100%" alt=""/>
+
+## 💼 Experience
+
+| Period | Role | Highlights |
+|---|---|---|
+| **09/2025 – Present** | **Software Engineer** · Directed Trust Company _(Remote, Phoenix AZ)_ | Secure self-directed IRA platform · ~40% security improvement via OWASP practices · Alloy identity verification cut fraudulent sign-ups by 15% · CSRF/XSS protection, Helmet, secure sessions |
+| **08/2022 – 09/2025** | **Frontend Lead** _(promoted from Associate Software Engineer)_ · Geekybugs _(Lahore)_ | Led frontend delivery · migrated legacy views to pixel-perfect web apps · mentored interns · code reviews & full SDLC ownership |
+| **06/2022 – 09/2023** | **Team Lead** · Dark Weather _(AI-powered weather app, freelance)_ | Async API/server rewrite: **2–3s → under 1s** responses · React + Tailwind UI revamp · AI Weather Assistant with OpenAI SDK, Qdrant & agentic tool-calling |
+
+## 🚀 Projects
+
+| Project | What I built | Stack |
+|---|---|---|
+| 🧠 **Hai-Sensei** | AI backend generating behavioral reports from meeting transcripts via **20–27 chained LLM workflow stages** with structured JSON handoffs | TypeScript · React · NestJS · PostgreSQL · AWS |
+| 🛍️ **Walmart Virtual Store CMS** | CMS backend for a mobile app creating virtual stores with themes, layouts & 3D product placement; approval workflows, RBAC, GCP CI/CD | TypeScript · ASP.NET Core · MS SQL · Firebase · Stripe · AWS S3 |
+| 🌐 **Emperia QuickStitch Dashboard** | Dashboard to render & manage 3D virtual worlds; per-tier plans, Stripe billing, usage alerts, community features | React · TypeScript · DRF · Postgres · Stripe · AWS · M3ter |
+| 🏦 **Directed IRA** | Self-directed IRA platform for alternative investments with regulatory compliance | React · TypeScript · NestJS · PostgreSQL · Datadog · HubSpot · Stripe · AWS |
+| 💇 **Nairobi Professionals** | Role-based marketplace for stylists, distributors & retail; admin panel, real-time chat, Stripe, social logins | React · NestJS · Postgres · Socket.io · Stripe · BigCommerce |
+
+**Open-source / personal:** [Rag-chatbot](https://github.com/ZohaibZahid12/Rag-chatbot) · [multi-tenant-rag-chatbot](https://github.com/ZohaibZahid12/multi-tenant-rag-chatbot) · [agency-app](https://github.com/ZohaibZahid12/agency-app)
+
+## 🎓 Education & Certifications
+
+- 🎓 **Bachelor's in Software Engineering** (2019 – 2023) — Data Structures & Algorithms, OOP, Databases, Machine Learning, Deep Learning, Information Security
+- 📜 The Complete Agentic AI Engineering Course (2025) — Ed Donner, Udemy
+- 📜 LLM Engineering: Master AI, Large Language Models & Agents — Ed Donner, Udemy
+- 📜 Node.js, Express, MongoDB & More: The Complete Bootcamp — Jonas Schmedtmann, Udemy
+- 📜 Web Development using ReactJS (2022)
 
 <img src="https://raw.githubusercontent.com/ZohaibZahid12/ZohaibZahid12/main/assets/divider.svg" width="100%" alt=""/>
 
@@ -88,18 +114,6 @@
 </div>
 
 <img src="https://raw.githubusercontent.com/ZohaibZahid12/ZohaibZahid12/main/assets/divider.svg" width="100%" alt=""/>
-
-## 📌 Featured Projects
-
-<div align="center">
-
-| Project | Description |
-|---|---|
-| [🤖 Rag-chatbot](https://github.com/ZohaibZahid12/Rag-chatbot) | Retrieval-augmented generation chatbot |
-| [🏢 multi-tenant-rag-chatbot](https://github.com/ZohaibZahid12/multi-tenant-rag-chatbot) | Multi-tenant RAG chatbot platform |
-| [💼 agency-app](https://github.com/ZohaibZahid12/agency-app) | Agency application |
-
-</div>
 
 ## 🌐 Connect With Me
 
