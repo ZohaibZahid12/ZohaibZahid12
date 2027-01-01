@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="30" viewBox="0 0 1000 30">
   <defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#58a6ff" stop-opacity="0"/><stop offset=".5" stop-color="#bc8cff"/><stop offset="1" stop-color="#ff7b72" stop-opacity="0"/></linearGradient></defs>
-  <path fill="none" stroke="url(#g)" stroke-width="2.5" stroke-linecap="round">
+  <path d="M0 15 Q125 0 250 15 T500 15 T750 15 T1000 15" fill="none" stroke="url(#g)" stroke-width="2.5" stroke-linecap="round">
     <animate attributeName="d" dur="4s" repeatCount="indefinite" values="
       M0 15 Q125 0 250 15 T500 15 T750 15 T1000 15;
       M0 15 Q125 30 250 15 T500 15 T750 15 T1000 15;

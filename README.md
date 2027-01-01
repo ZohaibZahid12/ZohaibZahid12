@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/header.svg" alt="Zohaib Zahid" width="100%"/>
+<img src="https://raw.githubusercontent.com/ZohaibZahid12/ZohaibZahid12/main/assets/header.svg" alt="Zohaib Zahid" width="100%"/>
 
 <a href="https://github.com/ZohaibZahid12"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&width=700&lines=Hi+%F0%9F%91%8B+I'm+Zohaib+Zahid;Building+things+with+code+%F0%9F%9A%80;Always+learning%2C+always+shipping+%E2%9A%A1;Open+to+collaborations+%F0%9F%A4%9D" alt="Typing SVG"/></a>
 
@@ -10,14 +10,14 @@
 <a href="https://github.com/ZohaibZahid12?tab=repositories"><img src="https://img.shields.io/github/stars/ZohaibZahid12?style=for-the-badge&logo=github&color=f0883e&label=stars" alt="stars"/></a>
 </p>
 
-<img src="assets/divider.svg" width="100%" alt=""/>
+<img src="https://raw.githubusercontent.com/ZohaibZahid12/ZohaibZahid12/main/assets/divider.svg" width="100%" alt=""/>
 
 </div>
 
 ## 👨‍💻 About Me
 
 <div align="center">
-<img src="assets/terminal.svg" alt="terminal intro" width="80%"/>
+<img src="https://raw.githubusercontent.com/ZohaibZahid12/ZohaibZahid12/main/assets/terminal.svg" alt="terminal intro" width="80%"/>
 </div>
 
 - 🔭 Currently working on **exciting new projects** — check my pinned repos
@@ -26,7 +26,7 @@
 - 💬 Ask me about **AI, RAG chatbots, Django and web development**
 - ⚡ Fun fact: I turn coffee into code ☕
 
-<img src="assets/divider.svg" width="100%" alt=""/>
+<img src="https://raw.githubusercontent.com/ZohaibZahid12/ZohaibZahid12/main/assets/divider.svg" width="100%" alt=""/>
 
 ## 🛠️ Tech Stack
 
@@ -52,7 +52,7 @@
 
 > 💡 Edit the icon lists above — full icon names at [skillicons.dev](https://skillicons.dev).
 
-<img src="assets/divider.svg" width="100%" alt=""/>
+<img src="https://raw.githubusercontent.com/ZohaibZahid12/ZohaibZahid12/main/assets/divider.svg" width="100%" alt=""/>
 
 ## 📊 GitHub Analytics
 
@@ -87,7 +87,7 @@
 
 </div>
 
-<img src="assets/divider.svg" width="100%" alt=""/>
+<img src="https://raw.githubusercontent.com/ZohaibZahid12/ZohaibZahid12/main/assets/divider.svg" width="100%" alt=""/>
 
 ## 📌 Featured Projects
 
