@@ -102,13 +102,13 @@
 
 </div>
 
-## 🐍 Contribution Snake
+## 🏙️ 3D Contribution City
 
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ZohaibZahid12/ZohaibZahid12/output/github-snake-dark.svg"/>
-  <img alt="snake animation" src="https://raw.githubusercontent.com/ZohaibZahid12/ZohaibZahid12/output/github-snake.svg" width="100%"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ZohaibZahid12/ZohaibZahid12/main/profile-3d-contrib/profile-night-rainbow.svg"/>
+  <img alt="3D contribution graph" src="https://raw.githubusercontent.com/ZohaibZahid12/ZohaibZahid12/main/profile-3d-contrib/profile-green-animate.svg" width="100%"/>
 </picture>
 
 </div>
